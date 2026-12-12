@@ -1,0 +1,7 @@
+scheme,rounds,messages,bytes_total,frames_total,frames_roundtrip,device_cycles,device_cycles_sci
+sym-1r,1,2,96,2,2,43200,4.3e+04
+hashchain-1r,1,2,72,2,2,25200,2.5e+04
+puf-2r,2,4,240,4,2,264800,2.6e+05
+ecc-2r,2,4,408,6,4,85440000,8.5e+07
+ecc-2r-light,2,4,376,6,4,56335200,5.6e+07
+pq-2r,2,4,11516,103,80,11512792,1.2e+07

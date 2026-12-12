@@ -1,0 +1,2 @@
+handshakes_run,failed,clusters_used,resid_per_k_mean,resid_per_k_min,resid_per_k_max,scheme,loss_levels,mac_levels,seeds,n_per_seed,rto,link,device
+20000,4,14,-1.9831,-2.2733,-1.6863,sym-1r|hashchain-1r,p05|p10|p20|clean,0|3,20261211|20261212|20261213|20261214|20261215,250,1.00,802154,m4_64

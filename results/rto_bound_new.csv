@@ -1,0 +1,25 @@
+link,scheme,raw_ms,rule_ms,validated
+802154,sym-1r,7.95,13.3,ns-3.37
+802154,hashchain-1r,7.18,12.5,ns-3.37
+802154,puf-2r,9.49,15.0,ns-3.37
+802154,ecc-2r,20.53,26.6,ns-3.37
+802154,ecc-2r-light,20.53,26.6,ns-3.37
+802154,pq-2r,554.74,587.5,ns-3.37
+802154_3hop,sym-1r,23.86,30.0,analytic only
+802154_3hop,hashchain-1r,21.55,27.6,analytic only
+802154_3hop,puf-2r,28.46,34.9,analytic only
+802154_3hop,ecc-2r,61.58,69.7,analytic only
+802154_3hop,ecc-2r-light,61.58,69.7,analytic only
+802154_3hop,pq-2r,1664.21,1752.4,analytic only
+nbiot,sym-1r,29.12,35.6,analytic only
+nbiot,hashchain-1r,25.28,31.5,analytic only
+nbiot,puf-2r,36.80,43.6,analytic only
+nbiot,ecc-2r,58.56,66.5,analytic only
+nbiot,ecc-2r-light,58.56,66.5,analytic only
+nbiot,pq-2r,1497.28,1577.1,analytic only
+lora_sf7,sym-1r,207.68,223.1,analytic only
+lora_sf7,hashchain-1r,172.58,186.2,analytic only
+lora_sf7,puf-2r,277.88,296.8,analytic only
+lora_sf7,ecc-2r,476.78,505.6,analytic only
+lora_sf7,ecc-2r-light,476.78,505.6,analytic only
+lora_sf7,pq-2r,14563.80,15297.0,analytic only

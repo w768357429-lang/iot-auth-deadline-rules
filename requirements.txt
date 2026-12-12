@@ -1,0 +1,3 @@
+# Only third-party dependency of the analytic model and the figure scripts.
+# Standard library covers everything else (csv, statistics, multiprocessing).
+matplotlib>=3.5,<4
