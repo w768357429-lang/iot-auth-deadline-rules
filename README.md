@@ -2,9 +2,9 @@
 
 This repository is the code-and-data companion to the letter *"Deadline Rules for
 Lightweight Authentication Handshakes on Constrained Wireless Links"*. It
-regenerates every figure, every table and every number reported in the letter
-and in its Supporting Information, from the aggregate CSV files that are
-bundled here.
+regenerates every figure and every table of the letter from the aggregate CSV
+files that are bundled here, and those CSVs in turn can be regenerated from the
+simulator.
 
 There is no new mechanism in the paper; the contribution is a set of design
 rules for sizing the application retransmission timer of a lightweight
@@ -118,8 +118,9 @@ Re-running it on the bundled inputs reproduces the bundled
 `ns3_rto_scan_all.csv` byte for byte (checked by SHA-256), which is the
 reproducibility claim we can support end to end for Table 4.
 
-`ns3-validation/NS3-FINDINGS.md` records what each configuration was meant to
-test and what came out.
+`ns3-validation/NS3-FINDINGS.md` records what each configuration tested and
+what came out, including where the analytic model and the packet-level runs
+part company.
 
 ## Data conventions
 
@@ -134,9 +135,9 @@ test and what came out.
 
 ## Licence and contact
 
-Dual-licensed: MIT for the code and CC BY 4.0 for the data and result files,
-as stated in `LICENSE.md`. Replace that file if your institution requires a
-single licence.
+Dual-licensed: MIT for the code under `code/` and `ns3-validation/`, and
+CC BY 4.0 for the data and result files under `results/` and
+`ns3-validation/results/`. See `LICENSE.md`.
 
 Correspondence: Bingli Hu, School of Economics and Management, Jiujiang
-Polytechnic University of Science and Technology — hubingli@jjput.edu.cn.
+Polytechnic University of Science and Technology, hubingli@jjput.edu.cn.

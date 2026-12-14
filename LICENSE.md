@@ -6,14 +6,11 @@ material.
 **Code** — everything under `code/`, `ns3-validation/` except its `results/`
 subdirectory, plus the shell scripts: MIT Licence, reproduced below.
 
-**Data** — everything under `results/`, `ns3-validation/results/` and
-`docs/NUMBER-TRACE.md`: Creative Commons Attribution 4.0 International
-(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. You may copy,
-redistribute and build on these files for any purpose, including commercial,
-provided you give appropriate credit and indicate whether changes were made.
-
-If you prefer a single licence for the whole repository, replace this file
-before publishing; the MIT text below then applies to the data files as well.
+**Data** — everything under `results/` and `ns3-validation/results/`:
+Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/. You may copy, redistribute and
+build on these files for any purpose, including commercial, provided you give
+appropriate credit and indicate whether changes were made.
 
 ---
 
